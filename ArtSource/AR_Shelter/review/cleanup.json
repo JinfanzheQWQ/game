@@ -1,0 +1,38 @@
+{
+  "Shelter0": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter1": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter2": {
+    "removedIntersectingFiberCards": 2,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter3": {
+    "removedIntersectingFiberCards": 4,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter0Far": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter1Far": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter2Far": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  },
+  "Shelter3Far": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  },
+  "ShelterTimber": {
+    "removedIntersectingFiberCards": 0,
+    "unhandledCoplanarPairs": 0
+  }
+}

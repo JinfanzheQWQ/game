@@ -1,0 +1,71 @@
+{
+  "code": 0,
+  "msg": "success",
+  "errorMessages": null,
+  "data": {
+    "priceType": "BILLING_ADAPTER",
+    "simplePriceText": "按输入图张数与输出分辨率计费",
+    "simplePointText": null,
+    "simplePrice": null,
+    "columns": [
+      {
+        "name": "计费项",
+        "width": null,
+        "identity": null
+      },
+      {
+        "name": "单价",
+        "width": null,
+        "identity": null
+      },
+      {
+        "name": "计费说明",
+        "width": null,
+        "identity": null
+      }
+    ],
+    "rows": [
+      {
+        "cells": [
+          "输入图",
+          "¥0.05/张",
+          "按张计费，首张也计费"
+        ],
+        "pointText": null
+      },
+      {
+        "cells": [
+          "输出图 1.5K",
+          "¥0.13/张",
+          "单张 ≤260万像素，含 1K、1.5K 档"
+        ],
+        "pointText": null
+      },
+      {
+        "cells": [
+          "输出图 2K",
+          "¥0.23/张",
+          "单张 >260万且 ≤462万像素，含 2K 档"
+        ],
+        "pointText": null
+      },
+      {
+        "cells": [
+          "输出图 4K UHD",
+          "¥0.52/张",
+          "单张 >462万像素，最高 830万像素"
+        ],
+        "pointText": null
+      }
+    ],
+    "floorTable": null,
+    "conditionPrices": null,
+    "conditionTitle": null,
+    "baseTitle": null,
+    "baseSubtitle": null,
+    "conditionSubtitle": null,
+    "tableTip": null,
+    "conditionColumns": null,
+    "conditionRows": null
+  }
+}

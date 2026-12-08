@@ -1,0 +1,10 @@
+{
+  "mode": "text-to-image",
+  "body": {
+    "prompt": "A professional stylized 3D game asset MODELING REFERENCE SHEET on warm cream background. Exactly THREE separated assets: at left a beautiful small old oak tree, in middle a short freshly cut tree stump, at right a small stack of 3 freshly cut logs. The same oak wood across all three. Front three-quarter orthographic view, entire objects visible with grounding shadows. Tree has a gently crooked tapering warm brown trunk, three branching limbs that SUPPORT a wide asymmetric canopy composed of 7 to 10 broad overlapping sculpted leaf masses, muted sage green and olive shadows, warm golden green tips, subtle hand painted color variation, NOT realistic photographic foliage, NOT a cone pine, NOT a perfectly spherical lollipop. Tree approximately 4 meters high and 3 meters wide, trunk visibly narrower than the canopy. Stump .45m high, broad roots touching ground, warm cut surface with readable concentric rings. Logs cut ends warm honey with rings, textured brown bark. Cohesive elegant hand-painted low-poly 3D strategy game style, softly faceted form, clean silhouette, no black outlines, no unnecessary tiny details, mobile game readable overhead from rotating camera. High quality like a crafted animated film miniature. No characters, no building, no captions, no text, no grid. Keep the tree generous in the sheet for inspecting branch and canopy construction. This reference will be rebuilt as actual optimized 3D meshes.",
+    "width": 2560,
+    "height": 1440,
+    "outputFormat": "png",
+    "watermark": "false"
+  }
+}

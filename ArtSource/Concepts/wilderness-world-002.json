@@ -1,0 +1,14 @@
+{
+  "taskId": "2129855282246807554",
+  "state": "SUCCESS",
+  "review": {
+    "verdict": "rejected",
+    "purpose": "高位俯视的大沙盘开局构图参考",
+    "notes": "已重新查看图片并按最新要求复核：画面有天空与地平线，镜头偏低，是河谷风景构图；即便没有建筑也不满足高位俯视、地面填满画面的沙盘目标。因此撤销构图通过结论，仅保留自然配色作为历史参考。",
+    "evidence": "ArtSource/Concepts/wilderness-world-002.png",
+    "evidenceSha256": "922570bd8482102632e95d26869a476860da4b7696fb448f08fbebfe6dde3c87",
+    "reviewedAt": "2026-12-07T08:39:42.506830+00:00"
+  },
+  "replaces": "three-peoples-world-001",
+  "supersededBy": "overhead-wilderness-003"
+}

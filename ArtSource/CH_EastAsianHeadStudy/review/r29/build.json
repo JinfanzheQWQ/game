@@ -1,0 +1,19 @@
+{
+  "revision": "r29",
+  "eye_centres": {
+    "L": [
+      0.03949969261884689,
+      -0.12983545660972595,
+      1.6501381397247314
+    ],
+    "R": [
+      -0.03949969261884689,
+      -0.12983545660972595,
+      1.6501381397247314
+    ]
+  },
+  "body_base_vertices": 18623,
+  "body_base_faces": 18560,
+  "view_camera": "fixed orthographic",
+  "scope": "static head-and-shoulder study; no rig or engine export"
+}

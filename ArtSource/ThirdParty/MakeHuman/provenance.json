@@ -1,0 +1,30 @@
+{
+  "project": "MakeHuman Community",
+  "license": "CC0 1.0 for bundled assets; see file headers and LICENSE.ASSETS.md",
+  "files": [
+    {
+      "file": "base.obj",
+      "gitBlobSha1": "d26635e9326e3cca30778fd7b9c00062b03cce09",
+      "bytes": 1749303,
+      "source": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj"
+    },
+    {
+      "file": "asian-male-young.target",
+      "gitBlobSha1": "8cd3ef3e9ddb06ee2d166f75f9ac10871251f938",
+      "bytes": 421040,
+      "source": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/macrodetails/asian-male-young.target"
+    },
+    {
+      "file": "universal-male-young-averagemuscle-averageweight.target",
+      "gitBlobSha1": "3f92e2939e50403aa89607e4889639ab337bcead",
+      "bytes": 604,
+      "source": "https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/targets/macrodetails/universal-male-young-averagemuscle-averageweight.target"
+    },
+    {
+      "file": "LICENSE.md",
+      "gitBlobSha1": "5d1a49d31ebdaa46b06c52eae2c005c678a63ffa",
+      "bytes": 3598,
+      "source": "https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md"
+    }
+  ]
+}

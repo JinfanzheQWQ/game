@@ -1,0 +1,10 @@
+{
+  "model": "Dola Seedream 5.5 Image To Image",
+  "source": "https://www.runninghub.ai/zh-cn/call-api/api-detail/2134102100000100019",
+  "input_images": 1,
+  "input_price_usd": 0.008,
+  "output_1k_price_usd": 0.02,
+  "expected_total_usd": 0.028,
+  "resolution": "1K",
+  "enhancements": false
+}

@@ -1,0 +1,98 @@
+PASS Initial world has no settlement
+PASS Initial world has zero construction sites
+PASS Reviewed shelter art is assigned
+PASS Initial scene has no prebuilt rendered shelter
+PASS Large world contains independent trees
+PASS Initial population: 36
+PASS Visible resource instances: 01-wilderness
+PASS Resource triangle ceiling: 01-wilderness
+PASS Minimap center click focuses world center
+PASS Zoom moves closer
+PASS Orbit keeps current focus
+PASS Pause button freezes simulation
+PASS Camera rotates while paused
+PASS Visible resource instances: 02-paused-rotated
+PASS Resource triangle ceiling: 02-paused-rotated
+PASS Resident inspection button selects a real citizen
+PASS 3x button drives application speed
+PASS First real site's stage matches the rendered mesh: 0
+PASS Resource triangle ceiling: 07-construction-stage0
+PASS Ground inspection shows real construction data: 07-construction-stage0
+PASS First real site's stage matches the rendered mesh: 1
+PASS Resource triangle ceiling: 07-construction-stage1
+PASS Ground inspection shows real construction data: 07-construction-stage1
+PASS First real site's stage matches the rendered mesh: 2
+PASS Resource triangle ceiling: 07-construction-stage2
+PASS Ground inspection shows real construction data: 07-construction-stage2
+PASS Physically delivered timber appears at a real worksite before frame construction
+PASS Resource triangle ceiling: 07-construction-delivered
+PASS Ground inspection shows real construction data: 07-construction-delivered
+PASS First real site's stage matches the rendered mesh: 3
+PASS Resource triangle ceiling: 07-construction-stage3
+PASS Ground inspection shows real construction data: 07-construction-stage3
+PASS Resource triangle ceiling: 08-completed-angle0
+PASS Ground inspection shows real construction data: 08-completed-angle0
+PASS Resource triangle ceiling: 08-completed-angle90
+PASS Ground inspection shows real construction data: 08-completed-angle90
+PASS Resource triangle ceiling: 08-completed-angle180
+PASS Ground inspection shows real construction data: 08-completed-angle180
+PASS Resource triangle ceiling: 08-completed-angle270
+PASS Ground inspection shows real construction data: 08-completed-angle270
+PASS Resource triangle ceiling: 09-settlement-context
+PASS Ground inspection shows real construction data: 09-settlement-context
+PASS Autonomous residents fell actual trees
+PASS Groups form through simulation
+PASS Residents select persistent building plots
+PASS Runtime construction state satisfies save invariants
+PASS Visible resource instances: 03-harvest-close
+PASS Resource triangle ceiling: 03-harvest-close
+PASS Visible resource instances: 04-mobile-landscape
+PASS Resource triangle ceiling: 04-mobile-landscape
+PASS Save/load preserves empty resource cells
+PASS Save/load preserves harvested timber and felling work
+PASS Save/load restores actual runtime world
+PASS Unity save/load preserves plots, delivered timber and construction labour
+PASS Every persistent site has exactly one rendered holder
+PASS Actual simulation displayed construction stage 0
+PASS Actual simulation displayed construction stage 1
+PASS Actual simulation displayed construction stage 2
+PASS Actual simulation displayed construction stage 3
+PASS Fixture: empty site displays no delivered wood
+PASS Fixture: first actual delivery removes carried wood and displays one pile without building a frame
+PASS Fixture: second actual delivery changes to the frame and consumes the displayed piles
+PASS Save/rebuild preserves stage at site 0
+PASS Entrance faces accessible work cell at site 0
+PASS Save/rebuild preserves stage at site 1
+PASS Entrance faces accessible work cell at site 1
+PASS Save/rebuild preserves stage at site 2
+PASS Entrance faces accessible work cell at site 2
+PASS Save/rebuild preserves stage at site 3
+PASS Entrance faces accessible work cell at site 3
+PASS Save/rebuild preserves stage at site 4
+PASS Entrance faces accessible work cell at site 4
+PASS Save/rebuild preserves stage at site 5
+PASS Entrance faces accessible work cell at site 5
+PASS Save/rebuild preserves stage at site 6
+PASS Entrance faces accessible work cell at site 6
+PASS Save/rebuild preserves stage at site 7
+PASS Entrance faces accessible work cell at site 7
+PASS Save/rebuild preserves stage at site 8
+PASS Entrance faces accessible work cell at site 8
+PASS Save/rebuild preserves stage at site 9
+PASS Entrance faces accessible work cell at site 9
+PASS Save/rebuild preserves stage at site 10
+PASS Entrance faces accessible work cell at site 10
+PASS Save/rebuild preserves stage at site 11
+PASS Entrance faces accessible work cell at site 11
+PASS Visible resource instances: 06-middle-distance
+PASS Resource triangle ceiling: 06-middle-distance
+PASS Visible resource instances: 05-overview
+PASS Resource triangle ceiling: 05-overview
+PASS Button target >=48: 寻找旅人
+PASS Button target >=48: 全景
+PASS Button target >=48: 暂停
+PASS Button target >=48: 3 倍
+PASS Button target >=48: 1 倍
+PASS Button target >=48: 保存
+PASS Button target >=48: 读档
+PASS

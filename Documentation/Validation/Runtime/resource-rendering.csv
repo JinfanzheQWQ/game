@@ -1,0 +1,17 @@
+view,visibleTrees,submittedResourceTriangles,resourceBatches,submissionMilliseconds
+01-wilderness,714,110394,19,0.319
+02-paused-rotated,771,118734,18,0.284
+07-construction-stage0,17,46348,6,0.043
+07-construction-stage1,14,39144,8,0.044
+07-construction-stage2,14,39144,8,0.047
+07-construction-delivered,17,47020,4,0.040
+07-construction-stage3,14,39060,8,0.044
+08-completed-angle0,6,17012,6,0.027
+08-completed-angle90,11,30960,8,0.051
+08-completed-angle180,12,33212,6,0.030
+08-completed-angle270,3,9360,8,0.038
+09-settlement-context,64,115484,14,0.060
+03-harvest-close,59,160336,4,0.051
+04-mobile-landscape,59,160336,4,0.056
+06-middle-distance,173,103452,6,0.087
+05-overview,1560,242536,37,0.465

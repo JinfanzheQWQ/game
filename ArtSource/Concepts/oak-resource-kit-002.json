@@ -1,0 +1,9 @@
+{
+  "job": "oak-resource-kit-002",
+  "taskId": "2129876749304573954",
+  "status": "SUCCESS",
+  "request": "Tools/art-requests/oak-resource-kit-001.json",
+  "replaces": "oak-resource-kit-001",
+  "sha256": "e61f19d85123be37bd758bb21eba174b8eb816289d56aceb6e48a32405f9bf5d",
+  "review": "Documentation/Validation/oak-resource-kit-002-review.md"
+}

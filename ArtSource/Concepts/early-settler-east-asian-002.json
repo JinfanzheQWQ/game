@@ -1,0 +1,14 @@
+{
+  "mode": "image-to-image",
+  "body": {
+    "resolution": "1K",
+    "outputFormat": "png",
+    "watermark": "false",
+    "background": "opaque",
+    "optimizePromptMode": "standard",
+    "prompt": "Edit this game character concept sheet. Keep the excellent tactile material quality, clothing design, adult proportions, full-body standing poses, placement of man on left and woman on right, warm ivory studio background, soft light, and the three small material swatches. Change BOTH characters into two distinct, appealing adult EAST ASIAN human early settlers, suitable for the starting stone-tool technology stage of a civilization sandbox. Natural contemporary-quality character design, respectful and individual, no caricature. The man is about thirty, a capable kind adult with balanced East Asian facial anatomy, natural dark brown eyes, softly defined cheekbones, moderate nose bridge, a broad natural face and relaxed mouth, clean shaven with no full beard or moustache. Give him dark near-black straight hair drawn back into a practical low knot or short tied tail with a plain fibre cord, a few loose strands around the temples, no elaborate historical crown or hairstyle. The woman is a distinct adult East Asian person about thirty, natural expressive dark brown eyes, black straight hair gathered in a practical low knot with a fibre tie, healthy outdoor complexion, no cosmetics or ornaments. Both look like dignified capable ordinary residents, not idols or children. Keep subtle warm medium skin tones and believable face structure, natural human ears. Retain their current simple clothing: man in sleeveless ochre soft-hide tunic over coarse undyed beige bast-fibre wrap skirt, woman in knee-length bast-fibre wrap tunic with a small hide shoulder reinforcement; cord belts, simple stitched skin pouches. Keep the visible leather grain, coarse weave, small irregular hand stitches, frayed hem edges, softly folded supple materials and twisted ropes. Keep the man barefoot; simplify the woman's footwear to primitive fibre/hide strips with a thin rough hide sole, no modern manufactured sandal. Attractive high quality sculptural painterly 3D game concept, approximately six-head adult proportions, not glossy dolls. Do not add Hanfu, kimonos, dynasty robes, metal, jewellery, armour, boots, modern tailoring, tools, ethnic costume symbols, text or logos. Do not change the early clothing technology or the balanced square composition. The principal requested change is East Asian human appearance and practical black hair; preserve all the costume/material quality.",
+    "imageUrls": [
+      "https://rh-hk-images-1252422369.cos.ap-hongkong.myqcloud.com/3282ef1c77cb4c69dbb6c5df501b3d47/output/f5b0d0ed-43c8-4f40-a2bc-66643d77ddf2.png"
+    ]
+  }
+}

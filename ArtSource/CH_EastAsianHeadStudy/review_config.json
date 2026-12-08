@@ -1,0 +1,54 @@
+{
+  "camera": {
+    "name": "Cam"
+  },
+  "background": {
+    "sample": [
+      850,
+      10,
+      90,
+      25
+    ],
+    "threshold": 55
+  },
+  "turnaround": {
+    "sheet": "/Users/jinfanzhej/game/tribe-observer/ArtSource/Concepts/early-settler-east-asian-002.png",
+    "panel_size": [
+      1024,
+      1024
+    ],
+    "px_per_m": 480,
+    "ground_y": 914,
+    "panels": []
+  },
+  "details": [
+    {
+      "name": "head",
+      "sheet": "/Users/jinfanzhej/game/tribe-observer/ArtSource/Concepts/early-settler-east-asian-002.png",
+      "crop": [
+        235,
+        44,
+        210,
+        239
+      ],
+      "renders": [
+        {
+          "name": "head34",
+          "target": [
+            0,
+            -0.016,
+            1.565
+          ],
+          "az": -22,
+          "el": 3,
+          "dist": 4,
+          "ortho": 0.55,
+          "res": [
+            630,
+            717
+          ]
+        }
+      ]
+    }
+  ]
+}

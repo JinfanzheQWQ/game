@@ -1,0 +1,9 @@
+{
+  "mode": "text-to-image",
+  "body": {
+    "resolution": "1K",
+    "outputFormat": "png",
+    "watermark": "false",
+    "prompt": "A professionally hand-painted albedo trim texture atlas for a premium stylized 3D primitive thatch hut. EXACT layout: top HALF (full width, exactly y0 to y512): dense weathered golden straw and dry reed stems flowing vertically downward, natural varying lengths and overlapping fine fibers with some broader flattened straw leaves, rich warm amber and desaturated honey tones, NOT wooden boards, no planks, no corrugated metal, no roof silhouette. Bottom LEFT QUARTER: brown tree bark with irregular vertically flowing deep crevices, peeled warm wood patches, small knots, no straight sawmill planks. Bottom RIGHT QUARTER: tightly wound tan natural fiber rope texture, diagonal braided twists running horizontally. All are flat orthographic seamless texture samples, filling their entire rectangular regions edge to edge. Subtle material microstructure and handcrafted painterly transitions, physically plausible moderately contrasted albedo without directional cast shadows, no specular highlights, no lighting gradient. No perspective, no object, no background, no labels, no text, no padding, no borders. Rich tactile natural organic surfaces, detailed enough for closeup while broad forms remain clear at mobile game size."
+  }
+}

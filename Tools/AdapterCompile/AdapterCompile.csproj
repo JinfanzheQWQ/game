@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- API compatibility check only. This does not launch Unity or validate scenes, asmdefs or rendering. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>ENABLE_LEGACY_INPUT_MANAGER</DefineConstants>
+    <NoWarn>$(NoWarn);0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../LogicTests/Projects/Domain/Domain.csproj" />
+    <ProjectReference Include="../LogicTests/Projects/Application/Application.csproj" />
+    <Compile Include="../../UnityProject/Assets/TribeObserver/Runtime/Infrastructure/**/*.cs" />
+    <Compile Include="../../UnityProject/Assets/TribeObserver/Runtime/Presentation/**/*.cs" />
+    <Reference Include="$(UnityContents)/Managed/UnityEngine/*.dll" />
+    <Reference Include="../../UnityProject/Library/ScriptAssemblies/Unity.TextMeshPro.dll" />
+    <Reference Include="$(UnityContents)/Resources/PackageManager/ProjectTemplates/libcache/com.unity.template.3d-8.1.3/ScriptAssemblies/UnityEngine.UI.dll" />
+  </ItemGroup>
+  <Target Name="RequireEditorAssemblies" BeforeTargets="ResolveReferences">
+    <Error Condition="!Exists('$(UnityContents)/Managed/UnityEngine/UnityEngine.CoreModule.dll')" Text="Pass -p:UnityContents pointing to the verified Unity 2022.3 Editor Contents directory." />
+  </Target>
+</Project>

@@ -1,0 +1,39 @@
+PASS Initial world has no settlement
+PASS Initial world has zero construction sites
+PASS Large world contains independent trees
+PASS Initial population: 36
+PASS Visible resource instances: 01-wilderness
+PASS Resource triangle ceiling: 01-wilderness
+PASS Minimap center click focuses world center
+PASS Zoom moves closer
+PASS Orbit keeps current focus
+PASS Pause button freezes simulation
+PASS Camera rotates while paused
+PASS Visible resource instances: 02-paused-rotated
+PASS Resource triangle ceiling: 02-paused-rotated
+PASS Resident inspection button selects a real citizen
+PASS 3x button drives application speed
+PASS Autonomous residents fell actual trees
+PASS Groups form through simulation
+PASS Residents select persistent building plots
+PASS Runtime construction state satisfies save invariants
+PASS Visible resource instances: 03-harvest-close
+PASS Resource triangle ceiling: 03-harvest-close
+PASS Visible resource instances: 04-mobile-landscape
+PASS Resource triangle ceiling: 04-mobile-landscape
+PASS Save/load preserves empty resource cells
+PASS Save/load preserves harvested timber and felling work
+PASS Save/load restores actual runtime world
+PASS Unity save/load preserves plots, delivered timber and construction labour
+PASS Visible resource instances: 06-middle-distance
+PASS Resource triangle ceiling: 06-middle-distance
+PASS Visible resource instances: 05-overview
+PASS Resource triangle ceiling: 05-overview
+PASS Button target >=48: 寻找旅人
+PASS Button target >=48: 全景
+PASS Button target >=48: 暂停
+PASS Button target >=48: 3 倍
+PASS Button target >=48: 1 倍
+PASS Button target >=48: 保存
+PASS Button target >=48: 读档
+PASS

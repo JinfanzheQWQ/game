@@ -1,0 +1,13 @@
+{
+  "mode": "image-to-image",
+  "body": {
+    "prompt": "Use case: stylized-concept. Asset: landscape direction reference for a fully 3D freely pannable and rotatable civilization sandbox. Image 1 is ONLY a reference for painterly stylized 3D art quality and A/B/C character identity, not its layout or advanced costumes. Create ONE beautiful wide landscape image, elevated 50-degree camera, a very large continuous inland wilderness extending well beyond all screen edges. Broad winding turquoise river with shallow sandy banks, branching tributary, rolling grassy meadows, dense rounded woodland clusters, distant pale rocky mountain ridges and gentle hills, clearly navigable land corridors. Soft warm morning sunlight, atmospheric depth, finely painted foliage, believable cohesive stylized 3D game landscape, appealing rich green and blue palette, readable terrain shapes. 18 tiny people in several loose scattered groups near freshwater, wearing simple modest rough linen tunics with muted moss/terracotta/turquoise accents referencing the three appearances; some gathering berries or branches, a few walking. The people are very small compared to the expansive landscape. This is day zero before civilization has built anything. Absolutely NO houses, huts, tents, shelters, towns, castle, village, ruins, farms, fences, roads, paved paths, bridge, wagon, forge or other man-made structures. NO floating island, NO miniature diorama edge, NO cutaway board, NO fixed three-village composition. NO UI, NO text, NO labels. Landscape concept only, not falsely labelled as screenshot. The beauty comes from nature and huge explorable scale.",
+    "imageUrls": [
+      "https://rh-hk-images-1252422369.cos.ap-hongkong.myqcloud.com/3282ef1c77cb4c69dbb6c5df501b3d47/output/de73a0f0-0691-4c7a-b03d-c451458dcf60.png"
+    ],
+    "width": 2560,
+    "height": 1440,
+    "outputFormat": "png",
+    "watermark": "false"
+  }
+}

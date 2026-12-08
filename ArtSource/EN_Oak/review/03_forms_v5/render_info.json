@@ -1,0 +1,74 @@
+{
+  "blend": "/Users/jinfanzhej/game/tribe-observer/ArtSource/EN_Oak/EN_Oak_forms.blend",
+  "mode": "material",
+  "engine": "cycles",
+  "bbox_min": [
+    -2.1184370517730713,
+    -1.065692663192749,
+    -0.0011392937740311027
+  ],
+  "bbox_max": [
+    2.3631272315979004,
+    1.0989848375320435,
+    4.550940990447998
+  ],
+  "size_xyz": [
+    4.481564521789551,
+    2.164677619934082,
+    4.552080154418945
+  ],
+  "objects": [
+    "EN_Oak_Wood_LOD0",
+    "EN_Oak_Top_Core_LOD0",
+    "EN_Oak_UpperLeft_Core_LOD0",
+    "EN_Oak_Front_Core_LOD0",
+    "EN_Oak_LeftWing_Core_LOD0",
+    "EN_Oak_RightWing_Core_LOD0",
+    "EN_Oak_RightFront_Core_LOD0",
+    "EN_Oak_LowLeft_Core_LOD0",
+    "EN_Oak_LowRight_Core_LOD0",
+    "EN_Oak_Leaves_LOD0"
+  ],
+  "renders": {
+    "front": {
+      "file": "ArtSource/EN_Oak/review/03_forms_v5/material_front.png",
+      "az_el_lens": [
+        0,
+        0,
+        0
+      ],
+      "distance": 10.186499266992442
+    },
+    "side": {
+      "file": "ArtSource/EN_Oak/review/03_forms_v5/material_side.png",
+      "az_el_lens": [
+        90,
+        0,
+        0
+      ],
+      "distance": 11.344943085831972
+    },
+    "threequarter": {
+      "file": "ArtSource/EN_Oak/review/03_forms_v5/material_threequarter.png",
+      "az_el_lens": [
+        35,
+        15,
+        50
+      ],
+      "distance": 10.327371298852892
+    },
+    "ref": {
+      "file": "ArtSource/EN_Oak/review/03_forms_v5/material_ref.png",
+      "az_el_lens": [
+        0.0,
+        72.0,
+        0.0
+      ],
+      "distance": 11.462232947349548
+    },
+    "gameplay": {
+      "file": "ArtSource/EN_Oak/review/03_forms_v5/material_gameplay_96px.png",
+      "subject_px": 96
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "evaluated_triangles": 328668,
+  "objects": 9,
+  "materials": 7,
+  "per_object": {
+    "Body_ContinuousBust": {
+      "verts": 19060,
+      "faces": 19058,
+      "tris": 38116,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Eye_L": {
+      "verts": 1442,
+      "faces": 1488,
+      "tris": 2880,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Eye_R": {
+      "verts": 1442,
+      "faces": 1488,
+      "tris": 2880,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Brow_L": {
+      "verts": 994,
+      "faces": 992,
+      "tris": 1984,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Brow_R": {
+      "verts": 994,
+      "faces": 992,
+      "tris": 1984,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_ConnectedSculpt": {
+      "verts": 130014,
+      "faces": 130012,
+      "tris": 260024,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Tie_0": {
+      "verts": 384,
+      "faces": 384,
+      "tris": 768,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Tie_1": {
+      "verts": 384,
+      "faces": 384,
+      "tris": 768,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Garment_HideShoulders": {
+      "verts": 9648,
+      "faces": 9632,
+      "tris": 19264,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    }
+  },
+  "profile": "render source study",
+  "eps_m": 5e-05,
+  "not_game_qa": true
+}

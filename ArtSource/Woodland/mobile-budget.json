@@ -1,0 +1,68 @@
+{
+  "ok": true,
+  "objects": {
+    "Oak": {
+      "tris": 2620,
+      "verts": 1430,
+      "materials": 1,
+      "modifiers": [],
+      "uv_maps": 1,
+      "shape_keys": 0
+    },
+    "OakFar": {
+      "tris": 276,
+      "verts": 158,
+      "materials": 1,
+      "modifiers": [],
+      "uv_maps": 1,
+      "shape_keys": 0
+    },
+    "Stump": {
+      "tris": 252,
+      "verts": 138,
+      "materials": 1,
+      "modifiers": [],
+      "uv_maps": 1,
+      "shape_keys": 0
+    },
+    "Timber": {
+      "tris": 180,
+      "verts": 96,
+      "materials": 1,
+      "modifiers": [],
+      "uv_maps": 1,
+      "shape_keys": 0
+    }
+  },
+  "total_tris": 3328,
+  "total_verts": 1822,
+  "draw_calls_est": 4,
+  "unique_materials": 1,
+  "textures": [
+    {
+      "name": "T_WoodlandPalette.png",
+      "size": [
+        512,
+        512
+      ],
+      "mb": 1.3
+    }
+  ],
+  "texture_vram_mb_uncompressed": 1.3,
+  "bones": 0,
+  "kind": "prop",
+  "budget": {
+    "name": "mobile",
+    "limits": {
+      "char_tris": 15000,
+      "prop_tris": 3000,
+      "materials": 2,
+      "tex": 1024,
+      "bones": 75
+    },
+    "over": [
+      "tris 3328 > 3000"
+    ],
+    "pass": false
+  }
+}

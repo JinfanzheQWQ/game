@@ -1,0 +1,8 @@
+PASS 寻找旅人 topmost canvas raycast target
+PASS 全景 topmost canvas raycast target
+PASS 暂停 topmost canvas raycast target
+PASS Pointer event chain pauses world
+PASS 3 倍 topmost canvas raycast target
+PASS 1 倍 topmost canvas raycast target
+PASS 保存 topmost canvas raycast target
+PASS 读档 topmost canvas raycast target

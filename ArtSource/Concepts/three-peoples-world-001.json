@@ -1,0 +1,13 @@
+{
+  "provider": "RunningHub",
+  "model": "Dola Seedream 5.5",
+  "taskId": "2129837392164515841",
+  "state": "SUCCESS",
+  "usage": {
+    "consumeMoney": null,
+    "consumeCoins": null,
+    "taskCostTime": "0",
+    "thirdPartyConsumeMoney": "0.043"
+  },
+  "purpose": "world and HUD concept only; not runtime screenshot or implemented UI"
+}

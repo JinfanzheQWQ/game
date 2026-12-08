@@ -1,0 +1,38 @@
+{
+  "blend": "/Users/jinfanzhej/game/tribe-observer/ArtSource/EN_Oak/EN_Oak_delivery.blend",
+  "mode": "material",
+  "engine": "cycles",
+  "bbox_min": [
+    -2.0573129653930664,
+    -1.3180863857269287,
+    0.0
+  ],
+  "bbox_max": [
+    2.3221380710601807,
+    1.3892561197280884,
+    4.55282735824585
+  ],
+  "size_xyz": [
+    4.379450798034668,
+    2.7073426246643066,
+    4.55282735824585
+  ],
+  "objects": [
+    "Oak"
+  ],
+  "renders": {
+    "ref": {
+      "file": "ArtSource/EN_Oak/review/overhead/material_ref.png",
+      "az_el_lens": [
+        0.0,
+        72.0,
+        0.0
+      ],
+      "distance": 11.342207103967667
+    },
+    "gameplay": {
+      "file": "ArtSource/EN_Oak/review/overhead/material_gameplay_96px.png",
+      "subject_px": 96
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "sheet": "/Users/jinfanzhej/game/tribe-observer/ArtSource/CH_EastAsianHeadStudy/review/r25/qa-wire-scaled.png",
+  "views": [
+    "/Users/jinfanzhej/game/tribe-observer/ArtSource/CH_EastAsianHeadStudy/review/r25/qa-wire-scaled_front.png",
+    "/Users/jinfanzhej/game/tribe-observer/ArtSource/CH_EastAsianHeadStudy/review/r25/qa-wire-scaled_right.png",
+    "/Users/jinfanzhej/game/tribe-observer/ArtSource/CH_EastAsianHeadStudy/review/r25/qa-wire-scaled_three_quarter.png"
+  ],
+  "layout": "3x1",
+  "order": [
+    "front",
+    "right",
+    "three_quarter"
+  ],
+  "thickness_m": {
+    "structure": 0.00018,
+    "fibers": 6e-06
+  },
+  "even_offset": false,
+  "reason": "Stock whole-bust relative thickness exceeds a hair diameter and its miter creates diagnostic spikes. Scene geometry is not modified or resaved."
+}

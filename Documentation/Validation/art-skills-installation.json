@@ -1,0 +1,44 @@
+[
+  {
+    "name": "blender-image-to-3d",
+    "installed": true,
+    "sha256": "d96993e47584b51cf1887856de043b58316502d8e59003e6e49563dc8c73250c",
+    "source": "majidmanzarpour/blender-game-skills",
+    "revision": "f5a1a73aad4a75911185df76dcafd60b1a506c6d"
+  },
+  {
+    "name": "blender-sculpting",
+    "installed": true,
+    "sha256": "cc5fe10def24140f78a0911b5338c87c489cf38fe6c735385c64330705e1c738",
+    "source": "EL4CTEO/blender-skills",
+    "revision": "9e2c3aa216bafc7561287b1dcd3a40a09e69f508"
+  },
+  {
+    "name": "blender-texturing",
+    "installed": true,
+    "sha256": "d1df25354626165849dbaa8905715192318f6044bcdb82381aa4355d602e655d",
+    "source": "EL4CTEO/blender-skills",
+    "revision": "9e2c3aa216bafc7561287b1dcd3a40a09e69f508"
+  },
+  {
+    "name": "blender-texture-baking",
+    "installed": true,
+    "sha256": "bf94f8054b6a9483214d2ceb3e160e44d2593b51154c553defa190272431ccb4",
+    "source": "EL4CTEO/blender-skills",
+    "revision": "9e2c3aa216bafc7561287b1dcd3a40a09e69f508"
+  },
+  {
+    "name": "blender-lighting-lookdev",
+    "installed": true,
+    "sha256": "adce74e508559230cd078bf658374a66ed1faa8a975eccfa196ea6d5a59e1e54",
+    "source": "EL4CTEO/blender-skills",
+    "revision": "9e2c3aa216bafc7561287b1dcd3a40a09e69f508"
+  },
+  {
+    "name": "blender-stylized-npr",
+    "installed": true,
+    "sha256": "78042e1fbfc1e095767e6c84657668c6e051014ab544d595e12016451e8746dd",
+    "source": "EL4CTEO/blender-skills",
+    "revision": "pre-existing installation; retained"
+  }
+]

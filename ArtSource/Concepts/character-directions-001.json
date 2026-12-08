@@ -1,0 +1,14 @@
+{
+  "model": "Dola Seedream 5.5",
+  "provider": "RunningHub",
+  "taskId": "2129834619045036033",
+  "state": "SUCCESS",
+  "usage": {
+    "consumeMoney": null,
+    "consumeCoins": null,
+    "taskCostTime": "0",
+    "thirdPartyConsumeMoney": "0.035"
+  },
+  "conceptOnly": true,
+  "userApprovedStyle": false
+}

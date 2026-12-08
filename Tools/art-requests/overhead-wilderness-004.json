@@ -1,0 +1,10 @@
+{
+  "mode": "text-to-image",
+  "body": {
+    "prompt": "One polished art direction reference of a very large civilization simulation MAP seen straight DOWN, orthographic overhead view, zero horizon. Wide 2560x1440 image of continuous land extending beyond ALL four edges. Map covers approximately 2 square kilometers. A meandering narrow jade river crosses diagonally, broad sage-green meadows, numerous irregular groves containing HUNDREDS of individually discernible SMALL trees with each canopy only 10 to 18 pixels across, ochre rock outcrops and low mountains viewed from ABOVE. Forest occupies roughly 35 percent. Soft hand-painted 3D strategy game aesthetic, tactile tiny sculpted trees, muted olive canopies, golden sunlit leaf tips, warm sand along shallow river banks, short shadows. Terrain should read like a playable strategy game map at its broad overview zoom. DO NOT magnify a scenic landmark; do NOT draw a postcard landscape or any sky. No people in this wide overview because they are too small to see. No buildings, shelters, huts, ruins, roads, paths, farms, bridges, boats, fences, borders or grid. Natural wilderness only. Elegant harmonious restrained colors, readable distributed resources, very high quality art. No text, no UI, no board edges, no floating island. This reference sets ONLY terrain and vegetation art direction and overview scale, NOT a static background texture.",
+    "width": 2560,
+    "height": 1440,
+    "outputFormat": "png",
+    "watermark": "false"
+  }
+}

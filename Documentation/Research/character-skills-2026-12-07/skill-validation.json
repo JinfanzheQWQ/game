@@ -1,0 +1,47 @@
+[
+  {
+    "skill": "blender-character-workflow",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "blender-iterative-refinement",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "grapeot-character-modeling",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "model-characters",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "sculpt-models",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "use-3d-software",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "3d-generalist",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "rig-characters",
+    "valid": true,
+    "result": "Skill is valid!"
+  },
+  {
+    "skill": "animate-characters",
+    "valid": true,
+    "result": "Skill is valid!"
+  }
+]

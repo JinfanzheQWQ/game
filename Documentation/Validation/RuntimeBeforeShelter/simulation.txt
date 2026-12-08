@@ -1,0 +1,8 @@
+Unity Play Mode, actual unscaled Update -> fixed simulation ticks.
+Time=120.1993
+People=36
+Settlements=5
+InitialTrees=4270
+FelledOrCollected=29
+Stumps=5
+ShelterSites=12

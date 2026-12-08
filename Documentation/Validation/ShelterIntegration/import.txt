@@ -1,0 +1,10 @@
+Unity 2022.3 import: axis witnesses, scale, mesh attributes
+PASS Shelter0: 104 triangles, 128 vertices, bounds=Center: (0.00, 0.18, -0.02), Extents: (2.04, 0.18, 1.97), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter0Far: 104 triangles, 128 vertices, bounds=Center: (0.00, 0.18, -0.02), Extents: (2.04, 0.18, 1.97), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter1: 1952 triangles, 3540 vertices, bounds=Center: (0.00, 1.68, 0.00), Extents: (2.06, 1.68, 2.12), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter1Far: 252 triangles, 300 vertices, bounds=Center: (0.00, 1.67, 0.00), Extents: (2.05, 1.67, 2.12), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter2: 4394 triangles, 9166 vertices, bounds=Center: (0.00, 1.69, -0.01), Extents: (2.25, 1.69, 2.13), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter2Far: 264 triangles, 324 vertices, bounds=Center: (0.00, 1.67, 0.00), Extents: (2.05, 1.67, 2.12), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter3: 5540 triangles, 11776 vertices, bounds=Center: (0.00, 1.69, -0.01), Extents: (2.25, 1.69, 2.13), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS Shelter3Far: 372 triangles, 544 vertices, bounds=Center: (0.00, 1.67, 0.00), Extents: (2.05, 1.67, 2.12), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z
+PASS ShelterTimber: 128 triangles, 144 vertices, bounds=Center: (0.16, 0.21, 2.75), Extents: (0.26, 0.21, 0.55), importedFront=(0.00, 0.00, -1.00), importedUp=(0.00, 1.00, 0.00), runtimeFront=+Z

@@ -1,0 +1,13 @@
+{
+  "mode": "image-to-image",
+  "body": {
+    "prompt": "Create ONE art direction concept for a vast freely pannable 3D civilization simulation sandbox, as seen from a HIGH OVERHEAD game camera looking DOWN at 78 degrees from the horizontal. Nearly top-down, very slight perspective, terrain fills EVERY corner and ALL four edges. The reference image guides only painterly stylized art quality and colors. COMPOSITION: aerial map view of a broad swathe of wilderness, river seen from above snaking diagonally across the entire frame, branching streams, patchwork of broad pale green meadows, irregular dense forest canopies, low rounded rocky ridges seen from above. Map continues far beyond all four screen edges. NO sky, NO horizon, NO distant skyline, NO vanishing point, NO cinematic landscape framing. Very large explorable world: individual people are tiny colored marks, about 5-8 pixels tall in this 2560 pixel wide image; tree canopies about 20 pixels wide. Soft illustrated 3D strategy game terrain, restrained sage and olive forests, jade water, warm sandbanks, subtle ochre rocks, beautiful readable shapes, gentle warm sunlight, short soft shadows. A few dozen tiny scattered people in rough linen and muted green, terracotta and teal accents on different areas of land. Civilization has not built anything: no houses, huts, tents, shelters, settlements, ruins, roads, farms, bridges, fences, boats or other structures. No grid, no board rim, no cutaway edges, no floating island, no UI, no text. This is a high-overhead sandbox MAP composition, grounded and beautiful, not a vista or close-up village. Favor vast terrain scale and clear river/forest/grassland regions.",
+    "imageUrls": [
+      "https://rh-hk-images-1252422369.cos.ap-hongkong.myqcloud.com/3282ef1c77cb4c69dbb6c5df501b3d47/output/de73a0f0-0691-4c7a-b03d-c451458dcf60.png"
+    ],
+    "width": 2560,
+    "height": 1440,
+    "outputFormat": "png",
+    "watermark": "false"
+  }
+}

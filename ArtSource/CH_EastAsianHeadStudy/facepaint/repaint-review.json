@@ -1,0 +1,19 @@
+{
+  "task_id": "2129973570045140993",
+  "resolution": [
+    1024,
+    1024
+  ],
+  "whole_face_projection": "rejected: unrequested beard, reshaped brow/lips and different facial highlights",
+  "usable_subset": "forehead-only skin microdetail crop, no eyes/lips/brows/hair",
+  "crop_xyxy": [
+    535,
+    235,
+    727,
+    363
+  ],
+  "processing": "remove 7px gaussian illumination; normalize relative pigment; mirror edges; retain original mesh and procedural regional colors",
+  "applied_to_model": false,
+  "source_charge": "0.028",
+  "new_generation_count": 1
+}

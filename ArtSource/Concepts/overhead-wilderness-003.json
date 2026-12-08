@@ -1,0 +1,13 @@
+{
+  "taskId": "2129858646197776385",
+  "state": "SUCCESS",
+  "review": {
+    "verdict": "rejected",
+    "purpose": "大沙盘高位地图尺度的开局构图参考",
+    "notes": "已实际查看：没有天空和预建城镇，但居民及局部河谷仍占较大比例，构图更接近局部场景，尚未形成用户强调的世界地图尺度。不能据此开始制作整张背景，更不能代替真实可砍伐树木与可采集资源。当前资源不通过，暂停继续生图，先实现对象交互。",
+    "evidence": "ArtSource/Concepts/overhead-wilderness-003.png",
+    "evidenceSha256": "d65ede44d8d4f258ed0f7724b06c484e387c8cc59580e7c64069aa188ecb3161",
+    "reviewedAt": "2026-12-07T08:50:47.485730+00:00"
+  },
+  "replaces": "wilderness-world-002"
+}

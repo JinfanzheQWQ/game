@@ -1,0 +1,55 @@
+{
+  "blend": "/Users/jinfanzhej/game/tribe-observer/ArtSource/EN_Oak/EN_Oak_master.blend",
+  "mode": "clay",
+  "engine": "workbench",
+  "bbox_min": [
+    -1.9889531135559082,
+    -0.9934806823730469,
+    0.0
+  ],
+  "bbox_max": [
+    2.2985100746154785,
+    1.0658327341079712,
+    4.619375228881836
+  ],
+  "size_xyz": [
+    4.287463188171387,
+    2.0593132972717285,
+    4.619375228881836
+  ],
+  "objects": [
+    "EN_Oak_Wood_Blockout",
+    "EN_Oak_Top_Blockout",
+    "EN_Oak_UpperLeft_Blockout",
+    "EN_Oak_Front_Blockout",
+    "EN_Oak_LeftWing_Blockout",
+    "EN_Oak_RightWing_Blockout",
+    "EN_Oak_RightFront_Blockout",
+    "EN_Oak_LowLeft_Blockout",
+    "EN_Oak_LowRight_Blockout"
+  ],
+  "renders": {
+    "front": {
+      "file": "ArtSource/EN_Oak/review/02_overhead/clay_front.png",
+      "az_el_lens": [
+        0,
+        0,
+        0
+      ],
+      "distance": 10.268406293699798
+    },
+    "ref": {
+      "file": "ArtSource/EN_Oak/review/02_overhead/clay_ref.png",
+      "az_el_lens": [
+        0.0,
+        72.0,
+        0.0
+      ],
+      "distance": 11.08975139260292
+    },
+    "gameplay": {
+      "file": "ArtSource/EN_Oak/review/02_overhead/clay_gameplay_48px.png",
+      "subject_px": 48
+    }
+  }
+}

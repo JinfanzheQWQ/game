@@ -1,0 +1,5 @@
+{
+  "name": "TribeObserver.Infrastructure",
+  "rootNamespace": "TribeObserver",
+  "references": ["TribeObserver.Domain", "TribeObserver.Application"]
+}

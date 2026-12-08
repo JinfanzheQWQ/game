@@ -1,0 +1,13 @@
+{
+  "provider": "RunningHub",
+  "model": "Dola Seedream 5.5",
+  "taskId": "2129837098579148802",
+  "state": "SUCCESS",
+  "usage": {
+    "consumeMoney": null,
+    "consumeCoins": null,
+    "taskCostTime": "0",
+    "thirdPartyConsumeMoney": "0.043"
+  },
+  "purpose": "concept model sheet, not actual 3D mesh"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "TribeObserver.Domain",
+  "rootNamespace": "TribeObserver",
+  "references": [],
+  "noEngineReferences": true
+}

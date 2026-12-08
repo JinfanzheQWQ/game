@@ -1,0 +1,22 @@
+{
+  "triangles": 4404,
+  "bones": 16,
+  "materials": 1,
+  "clips": {
+    "Idle": 48,
+    "Walk": 24,
+    "Run": 18,
+    "Chop": 30,
+    "Carry": 30,
+    "Gather": 36,
+    "Celebrate": 36,
+    "Attack": 24,
+    "Hit": 16,
+    "Death": 36
+  },
+  "dimensions": [
+    0.8560000061988831,
+    0.6579999923706055,
+    1.7300001382827759
+  ]
+}

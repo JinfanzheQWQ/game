@@ -1,0 +1,12 @@
+{
+  "name": "TribeObserver.Presentation",
+  "rootNamespace": "TribeObserver",
+  "references": [
+    "TribeObserver.Domain",
+    "TribeObserver.Application",
+    "TribeObserver.Infrastructure",
+    "Unity.ugui",
+    "Unity.InputSystem",
+    "Unity.TextMeshPro"
+  ]
+}

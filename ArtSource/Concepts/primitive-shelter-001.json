@@ -1,0 +1,9 @@
+{
+  "mode": "text-to-image",
+  "body": {
+    "resolution": "1K",
+    "outputFormat": "png",
+    "watermark": "false",
+    "prompt": "Game asset reference sheet, one primitive first shelter for a beautiful stylized 3D civilization sandbox, hand painted natural warm ochre thatch and weathered wood, softly rounded realistic construction, restrained detail, readable silhouette. Clean pale ivory background. A single compact A-frame lean-to hut made only of forked tree branches, rope lashings and layered straw/reed roof. No house walls, no stone masonry, no windows, no chimney, no metal, no flag, no people, no scenery. Dimensions approximately 4 meters wide, 4 meters deep, 3 meters tall. Roof goes nearly to ground on both sides, triangular open entrance, warm shaded interior, six structural poles, gently irregular ragged roof edges. One large main finished shelter shown at front-right three-quarter elevated 35 degree view occupying upper two thirds of image. Bottom row three smaller consistent construction stages of exactly the same shelter at same angle: bare timber frame, frame with back half thatch covering, finished shelter. All stages same dimensions and materials. Attractive premium cozy strategy-game art direction, broad readable material strokes, sculptural roof bundles, subtle color variation, no photorealism, no glossy plastic. No text, no labels, no border."
+  }
+}

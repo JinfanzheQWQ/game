@@ -1,0 +1,58 @@
+{
+  "Oak": {
+    "dimensions": [
+      3.4102909564971924,
+      4.701725482940674,
+      3.024066686630249
+    ],
+    "triangles": 784,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensionsMatch": true
+  },
+  "OakFar": {
+    "dimensions": [
+      3.2381014823913574,
+      4.656277656555176,
+      2.6668238639831543
+    ],
+    "triangles": 168,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensionsMatch": true
+  },
+  "Stump": {
+    "dimensions": [
+      0.835302472114563,
+      0.4536479711532593,
+      0.8374267220497131
+    ],
+    "triangles": 140,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensionsMatch": true
+  },
+  "Timber": {
+    "dimensions": [
+      0.7099711894989014,
+      0.64019376039505,
+      1.2999999523162842
+    ],
+    "triangles": 84,
+    "scale": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "dimensionsMatch": true
+  }
+}

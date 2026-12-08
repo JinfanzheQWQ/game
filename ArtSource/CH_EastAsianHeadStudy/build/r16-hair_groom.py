@@ -1,0 +1,233 @@
+"""Continuous swept coiffure with a directional sculpt field.
+The scalp shell carries the broad masses; only the loose temple lock and tail
+need separate volumes. Diagnostic lighting is owned by build_study.py.
+"""
+import math
+import random
+import bpy
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+
+TAU = math.tau
+
+def smooth(t):
+    t = max(0.0, min(1.0, t))
+    return t * t * (3.0 - 2.0 * t)
+
+
+def build(ctx):
+    mesh, bvh = ctx['mesh'], ctx['bvh']
+    center = Vector((0, .015, 1.667))
+    material = ctx['mat']('Hair_SweptBlack', (.045, .035, .028), .78)
+    nt = material.node_tree
+    bs = next(n for n in nt.nodes if n.type == 'BSDF_PRINCIPLED')
+    bs.inputs['Specular IOR Level'].default_value = .10
+    bs.inputs['Anisotropic'].default_value = .24
+    uv = nt.nodes.new('ShaderNodeTexCoord')
+    scale = nt.nodes.new('ShaderNodeVectorMath'); scale.operation = 'MULTIPLY'
+    scale.inputs[1].default_value = (450, 4, 1)
+    nt.links.new(uv.outputs['UV'], scale.inputs[0])
+    noise = nt.nodes.new('ShaderNodeTexNoise'); noise.inputs['Scale'].default_value = 1
+    noise.inputs['Detail'].default_value = 2
+    nt.links.new(scale.outputs[0], noise.inputs['Vector'])
+    bump = nt.nodes.new('ShaderNodeBump'); bump.inputs['Strength'].default_value = .20
+    bump.inputs['Distance'].default_value = .00018
+    nt.links.new(noise.outputs['Fac'], bump.inputs['Height'])
+    nt.links.new(bump.outputs['Normal'], bs.inputs['Normal'])
+
+    def skin(direction):
+        d = Vector(direction).normalized()
+        hit = bvh.ray_cast(center + d * .6, -d)[0]
+        if hit is None:
+            raise RuntimeError('Scalp surface projection missed')
+        return hit
+
+    # The strand coordinate is longitude around a tilted front-to-nape axis.
+    # Continuous relief eliminates the disconnected straight-cut ribbon roots.
+    def flow(d):
+        angle = math.atan2(d.x, d.z + .30 * d.y)
+        travel = math.acos(max(-1., min(1., -d.y))) / math.pi
+        angle += .11 * math.sin(travel * math.pi) + .035 * math.sin(angle * 3 + travel * 4)
+        return angle, travel
+
+    n, rows = 192, 64
+    vs, fs, uv_coords = [], [], []
+    vs.append(tuple(skin((0, 0, 1)) + Vector((0, 0, .011))))
+    uv_coords.append((.5, .5))
+    for j in range(1, rows + 1):
+        u = j / rows
+        for i in range(n):
+            phi = TAU * i / n
+            front = max(0, math.cos(phi))
+            side = abs(math.sin(phi))
+            boundary = 1.10 + .91 * (1 - math.cos(phi)) / 2
+            boundary -= .12 * side * front
+            boundary += .024 * math.sin(phi * 3) * front + .010 * math.sin(phi * 17 + .6)
+            theta = u * boundary
+            d = Vector((math.sin(theta) * math.sin(phi), -math.sin(theta) * math.cos(phi), math.cos(theta)))
+            angle, travel = flow(d)
+            edge = smooth((1 - u) / .105)
+            bulk = .006 + .014 * front * math.sin(math.pi * u) ** 1.2 + .004 * side
+            # Non-uniform broad groups and shallow finer channels follow one field.
+            broad = .0007 * (math.cos(angle * 17 + .5 * math.sin(travel * 5)) + .4 * math.sin(angle * 29 + 1))
+            fine = 0.0 # subpixel strands are shader relief; avoid geometric aliasing
+            offset = .0008 + edge * (bulk + broad + fine)
+            q = skin(d) + d * offset
+            q.z += .005 * max(0, -math.sin(phi)) * math.sin(math.pi * u) * edge
+            vs.append(tuple(q)); uv_coords.append((angle / TAU + .5, travel))
+    for i in range(n):
+        fs.append((0, 1 + i, 1 + (i + 1) % n))
+    for j in range(rows - 1):
+        for i in range(n):
+            a = 1 + j * n + i; b = 1 + j * n + (i + 1) % n
+            fs.append((a, b, b + n, a + n))
+    cap = mesh('Hair_ContinuousSweep', vs, fs, material, uv_coords)
+    shell = cap.modifiers.new('Hairline inward shell', 'SOLIDIFY'); shell.thickness = .004; shell.offset = -1
+    surface = BVHTree.FromPolygons([Vector(v) for v in vs], fs)
+
+    def bezier(ctrl, count=52):
+        a,b,c,d = map(Vector, ctrl)
+        return [a*(1-t)**3 + b*(3*(1-t)**2*t) + c*(3*(1-t)*t*t) + d*t**3 for t in [j/(count-1) for j in range(count)]]
+
+    def lock(name, ctrl, width, depth, root=.45):
+        pts = bezier(ctrl)
+        if name == 'Hair_LooseTemple':
+            fitted=[]
+            for j,p in enumerate(pts):
+                d=(p-center).normalized();hit=surface.ray_cast(center+d*.6,-d)[0]
+                if hit is None or (hit-center).dot(d)<=0:hit=skin(d)
+                t=j/(len(pts)-1)
+                fitted.append(hit+d*(.0004+.0025*math.sin(math.pi*t)))
+            pts=fitted
+        verts=[]; faces=[]; tex=[]; ring=32
+        for j,p in enumerate(pts):
+            t=j/(len(pts)-1)
+            tangent=(pts[min(j+1,len(pts)-1)]-pts[max(0,j-1)]).normalized()
+            radial=Vector((0,-1,0)) if name.startswith('Hair_Tail') else (p-center).normalized()
+            cross=tangent.cross(radial).normalized(); normal=cross.cross(tangent).normalized()
+            shape=(root+(1-root)*math.sin(math.pi*t)**.55)*(1-smooth((t-.82)/.18))+.025
+            for k in range(ring):
+                angle=TAU*k/ring
+                relief=1+.055*math.sin(7*angle+t*4)+.020*math.sin(15*angle-t*3)
+                q=p+cross*(width*shape*math.cos(angle))+normal*(depth*shape*math.sin(angle)*relief)
+                verts.append(tuple(q));tex.append((k/ring,t))
+        for j in range(len(pts)-1):
+            for k in range(ring):
+                a=j*ring+k;b=j*ring+(k+1)%ring;faces.append((a,b,b+ring,a+ring))
+        faces.append(tuple(reversed(range(ring))))
+        faces.append(tuple((len(pts)-1)*ring+k for k in range(ring)))
+        return mesh(name,verts,faces,material,tex)
+
+    # Individual tapered fibers carry highlights. Substrate only supplies volume.
+    fiber_mats=[]
+    for k,color in enumerate([(.055,.042,.032),(.071,.055,.040),(.087,.063,.044),(.048,.038,.031)]):
+        fm=ctx['mat']('Hair_Fiber_%d'%k,color,.47+.025*k)
+        fbs=next(n for n in fm.node_tree.nodes if n.type=='BSDF_PRINCIPLED')
+        fbs.inputs['Specular IOR Level'].default_value=.33
+        fbs.inputs['Anisotropic'].default_value=.55
+        tangent=fm.node_tree.nodes.new('ShaderNodeTangent');tangent.direction_type='UV_MAP';tangent.uv_map='UVMap'
+        fm.node_tree.links.new(tangent.outputs['Tangent'],fbs.inputs['Tangent'])
+        fiber_mats.append(fm)
+    fiber_v=[];fiber_f=[];fiber_uv=[];fiber_material=[]
+    rng=random.Random(34811)
+    def add_fiber(points,radius,shade):
+        base=len(fiber_v);count=len(points);ring=4
+        for j,p in enumerate(points):
+            t=j/(count-1)
+            tan=(points[min(j+1,count-1)]-points[max(0,j-1)]).normalized()
+            normal=p-center
+            normal=(normal-tan*normal.dot(tan)).normalized();bitan=tan.cross(normal).normalized()
+            taper=(.48+.52*math.sin(math.pi*t)**.35)*(1-.90*smooth((t-.82)/.18))
+            for k in range(ring):
+                a=TAU*k/ring;q=p+(normal*math.cos(a)+bitan*math.sin(a))*max(.000028,radius*taper)
+                fiber_v.append(tuple(q));fiber_uv.append((t,k/ring))
+        for j in range(count-1):
+            for k in range(ring):
+                a=base+j*ring+k;b=base+j*ring+(k+1)%ring
+                fiber_f.append((a,b,b+ring,a+ring));fiber_material.append(shade)
+        fiber_f.append(tuple(base+k for k in reversed(range(ring))));fiber_material.append(shade)
+        fiber_f.append(tuple(base+(count-1)*ring+k for k in range(ring)));fiber_material.append(shade)
+    def direction(theta,phi):
+        tilt=.27
+        return Vector((math.sin(theta)*math.sin(phi),-math.cos(theta)*math.cos(tilt)+math.sin(theta)*math.cos(phi)*math.sin(tilt),math.cos(theta)*math.sin(tilt)+math.sin(theta)*math.cos(phi)*math.cos(tilt)))
+    def allowed(d):
+        phi=math.atan2(d.x,-d.y);front=max(0,math.cos(phi));side=abs(math.sin(phi))
+        boundary=1.10+.91*(1-math.cos(phi))/2-.12*side*front+.024*math.sin(phi*3)*front+.010*math.sin(phi*17+.6)
+        return math.acos(max(-1,min(1,d.z)))<=boundary
+    for strand in range(820):
+        phi=-math.pi+TAU*(strand+rng.random()*.65)/820
+        candidates=[i*math.pi/240 for i in range(1,240) if allowed(direction(i*math.pi/240,phi))]
+        if len(candidates)<12:continue
+        begin,end=min(candidates),max(candidates)
+        pts=[];phase=rng.random()*TAU;lift=rng.uniform(.00016,.0008)
+        for j in range(48):
+            t=j/47;theta=begin+(end-begin)*t
+            sweep=.045*math.sin(math.pi*t)+.005*math.sin(t*8+phase)*math.sin(math.pi*t)
+            d=direction(theta,phi+sweep)
+            hit=surface.ray_cast(center+d*.6,-d)[0]
+            if hit is None or (hit-center).dot(d)<0:hit=skin(d)
+            pts.append(hit+d*(.000025+smooth(t/.07)*smooth((1-t)/.07)*(.0004+lift*math.sin(math.pi*t))))
+        add_fiber(pts,rng.uniform(.00015,.00026),rng.randrange(4))
+    # Loose lock is a small curved bundle, not a flat pointed polygon.
+    for j in range(34):
+        spread=(j-16.5)*.00018
+        raw=bezier([(-.025+spread,-.108,1.754),(-.059+spread,-.138,1.738),(-.062+spread,-.131,1.722),(-.080+spread*.2,-.106,1.703+rng.uniform(-.005,.003))],42)
+        pts=[]
+        for i,p in enumerate(raw):
+            d=(p-center).normalized();hit=surface.ray_cast(center+d*.6,-d)[0]
+            if hit is None or (hit-center).dot(d)<0:hit=skin(d)
+            t=i/(len(raw)-1);pts.append(hit+d*(.00002+.0018*math.sin(math.pi*t)))
+        add_fiber(pts,.00020,rng.randrange(4))
+    for j in range(5):
+        x=(j-2)*.011
+        lock('Hair_Tail_%02d'%j,[(x*.6,.087,1.664),(x,.149,1.634),(x+.009,.162,1.539),(x+.008,.113+j*.004,1.483+(j%3)*.012)],.016,.010,.7)
+    # Sample the visible surface of all tail locks, rather than burying fibers
+    # inside independently guessed guide curves.
+    tail_objects=[o for o in ctx['COL'].objects if o.type=='MESH' and o.name.startswith('Hair_Tail_')]
+    tail_v=[];tail_f=[]
+    for ob in tail_objects:
+        base=len(tail_v);tail_v.extend(v.co.copy() for v in ob.data.vertices)
+        tail_f.extend([tuple(base+i for i in poly.vertices) for poly in ob.data.polygons])
+    tail_surface=BVHTree.FromPolygons(tail_v,tail_f)
+    tail_center=bezier([(0,.088,1.664),(0,.149,1.634),(.009,.162,1.539),(.01,.122,1.492)],68)
+    for j in range(230):
+        angle=TAU*(j+rng.random()*.7)/230;pts=[]
+        for k,p in enumerate(tail_center):
+            t=k/(len(tail_center)-1);tan=(tail_center[min(k+1,len(tail_center)-1)]-tail_center[max(0,k-1)]).normalized()
+            cross=tan.cross(Vector((0,-1,0))).normalized();normal=cross.cross(tan).normalized()
+            phi=angle+.06*math.sin(t*6+j*.3);direction=cross*math.cos(phi)+normal*math.sin(phi)
+            hit=tail_surface.ray_cast(p+direction*.14,-direction)[0]
+            if hit is None:continue
+            lift=.000025+.0006*math.sin(math.pi*t)
+            pts.append(hit+direction*lift)
+        if len(pts)>4:add_fiber(pts,rng.uniform(.00016,.00024),rng.randrange(4))
+    # Fine short roots soften the uninterrupted forehead edge.
+    for j in range(75):
+        phi=-1.20+j*2.4/74+rng.uniform(-.009,.009);front=max(0,math.cos(phi));side=abs(math.sin(phi))
+        edge=1.10+.91*(1-math.cos(phi))/2-.12*side*front+.024*math.sin(phi*3)*front+.010*math.sin(phi*17+.6)
+        pts=[];extent=rng.uniform(.057,.068)
+        for k in range(16):
+            t=k/15;theta=edge*(.965+t*extent)
+            d=Vector((math.sin(theta)*math.sin(phi),-math.sin(theta)*math.cos(phi),math.cos(theta)))
+            hit=skin(d);pts.append(hit+d*(.00008+.0025*(1-t)))
+        add_fiber(pts,.00012,rng.randrange(4))
+    fibers=mesh('Hair_FineFibers',fiber_v,fiber_f,fiber_mats[0],fiber_uv)
+    for mat in fiber_mats[1:]:fibers.data.materials.append(mat)
+    for polygon,shade in zip(fibers.data.polygons,fiber_material):polygon.material_index=shade
+    for k in range(3):
+        verts=[];faces=[];tex=[]
+        for i in range(64):
+            a=TAU*i/64
+            for j in range(10):
+                b=TAU*j/10
+                z=1.617+k*.0035
+                p=min(tail_center,key=lambda q:abs(q.z-z)).copy();p.z=z
+                outward=Vector((math.cos(a),math.sin(a),0))
+                hit=tail_surface.ray_cast(p+outward*.14,-outward)[0]
+                if hit is None:raise RuntimeError('Tie failed to meet tail surface')
+                q=hit+outward*(.00055+.0011*math.cos(b))+Vector((0,0,.0011*math.sin(b)))
+                verts.append(tuple(q))
+                tex.append((i/64,j/10))
+        for i in range(64):
+            for j in range(10):faces.append((i*10+j,i*10+(j+1)%10,((i+1)%64)*10+(j+1)%10,((i+1)%64)*10+j))
+        mesh('Hair_Tie_%d'%k,verts,faces,ctx['ROPE'],tex)

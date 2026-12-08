@@ -1,0 +1,111 @@
+{
+  "status": "Revised texture accepted by user on 2026-12-07; engine verification separate",
+  "source": "AR_Shelter_delivery.blend",
+  "sourceSha256": "a2f43dc1c96b0f7df90347de9bfc66f419be19b8d6aa0d4131a5b96d99a1871f",
+  "units": "metres",
+  "sourceFront": "-Y",
+  "sourceUp": "Z",
+  "material": "URP Lit, double sided straw fibres, one shared atlas, instancing",
+  "textures": {
+    "albedo": 1024,
+    "normal": 512,
+    "roughness": 512
+  },
+  "acceptedWarnings": [
+    "Shared trim UVs overlap intentionally",
+    "Straw fibre cards are open and double sided",
+    "Plot stakes are separate grounded objects"
+  ],
+  "meshes": {
+    "Shelter0": {
+      "triangles": 104,
+      "size": [
+        4.080408096313477,
+        3.946519374847412,
+        0.3499999940395355
+      ],
+      "vertices": 60,
+      "file": "Shelter0.fbx"
+    },
+    "Shelter1": {
+      "triangles": 1952,
+      "size": [
+        4.121678352355957,
+        4.239999771118164,
+        3.3577353954315186
+      ],
+      "vertices": 1002,
+      "file": "Shelter1.fbx"
+    },
+    "Shelter2": {
+      "triangles": 4394,
+      "size": [
+        4.49682092666626,
+        4.26200008392334,
+        3.37981915473938
+      ],
+      "vertices": 3142,
+      "file": "Shelter2.fbx"
+    },
+    "Shelter3": {
+      "triangles": 5540,
+      "size": [
+        4.497504234313965,
+        4.26200008392334,
+        3.37981915473938
+      ],
+      "vertices": 4114,
+      "file": "Shelter3.fbx"
+    },
+    "Shelter0Far": {
+      "triangles": 104,
+      "size": [
+        4.080408096313477,
+        3.946519374847412,
+        0.3499999940395355
+      ],
+      "vertices": 60,
+      "file": "Shelter0Far.fbx"
+    },
+    "Shelter1Far": {
+      "triangles": 252,
+      "size": [
+        4.108663082122803,
+        4.239999771118164,
+        3.348548173904419
+      ],
+      "vertices": 144,
+      "file": "Shelter1Far.fbx"
+    },
+    "Shelter2Far": {
+      "triangles": 264,
+      "size": [
+        4.108663082122803,
+        4.239999771118164,
+        3.348548173904419
+      ],
+      "vertices": 152,
+      "file": "Shelter2Far.fbx"
+    },
+    "Shelter3Far": {
+      "triangles": 372,
+      "size": [
+        4.108663082122803,
+        4.239999771118164,
+        3.348548173904419
+      ],
+      "vertices": 216,
+      "file": "Shelter3Far.fbx"
+    },
+    "ShelterTimber": {
+      "triangles": 128,
+      "size": [
+        0.5168265104293823,
+        1.1095755100250244,
+        0.4153839945793152
+      ],
+      "vertices": 72,
+      "file": "ShelterTimber.fbx"
+    }
+  }
+}

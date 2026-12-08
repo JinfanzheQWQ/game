@@ -1,0 +1,34 @@
+{
+  "task_id": "2129982518664286210",
+  "job": "head-skin-repaint-002",
+  "model": "Dola Seedream 5.5",
+  "site": "runninghub.ai",
+  "request_resolution": "1K",
+  "actual_resolution": [
+    1024,
+    1024
+  ],
+  "charge": "0.028",
+  "verdict": "accepted",
+  "purpose": "Front pigment source for the static head-study material; not a finished 360 degree texture or approved character",
+  "evidence": [
+    "facepaint/repaint-002-crop.png",
+    "facepaint/projection-preparation.json",
+    "review/r21/threequarter.png",
+    "review/r21/side.png",
+    "review/r21/back.png"
+  ],
+  "inspection": [
+    "Clean-shaven face, no residual moustache or beard.",
+    "Original target square and facial layout retained closely.",
+    "Lip seam corrected locally by measured maximum15.42px.",
+    "Actual r21 front/side/back opened; no duplicate eyebrow mesh or visible face projection rim.",
+    "Real eyeballs retained; no projected pupil geometry."
+  ],
+  "limitations": [
+    "Single frontal source has invented pore/color details.",
+    "Luminance suppression is approximate; not a calibrated albedo scan.",
+    "Full low-poly UV bake and engine validation required.",
+    "Model appearance remains unapproved."
+  ]
+}

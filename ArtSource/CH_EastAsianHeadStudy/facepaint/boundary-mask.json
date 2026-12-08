@@ -1,0 +1,12 @@
+{
+  "source": "textures/T_Face_Pigment.png",
+  "output": "textures/T_Face_Pigment_Bound.png",
+  "rgb_unchanged": true,
+  "resolution": [
+    1024,
+    1024
+  ],
+  "method": "skin chroma silhouette; row bounds smoothed sigma4px; alpha inset18px and feather62px",
+  "purpose": "prevent generated backdrop and silhouette highlight from projecting onto cheek/jaw",
+  "paid_generation": false
+}

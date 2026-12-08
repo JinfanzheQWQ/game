@@ -1,0 +1,250 @@
+{
+  "evaluated_triangles": 268128,
+  "objects": 24,
+  "materials": 8,
+  "per_object": {
+    "Body_ContinuousBust": {
+      "verts": 76234,
+      "faces": 76232,
+      "tris": 152464,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Eyeball_L": {
+      "verts": 922,
+      "faces": 960,
+      "tris": 1840,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Iris_L": {
+      "verts": 385,
+      "faces": 384,
+      "tris": 720,
+      "islands": 1,
+      "boundary_edges": 48,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Eyeball_R": {
+      "verts": 922,
+      "faces": 960,
+      "tris": 1840,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Iris_R": {
+      "verts": 385,
+      "faces": 384,
+      "tris": 720,
+      "islands": 1,
+      "boundary_edges": 48,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Brow_L": {
+      "verts": 994,
+      "faces": 992,
+      "tris": 1984,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Brow_R": {
+      "verts": 994,
+      "faces": 992,
+      "tris": 1984,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_MainMass": {
+      "verts": 21698,
+      "faces": 21696,
+      "tris": 43392,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_00": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_01": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_02": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_03": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_04": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_05": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Swept_06": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Forelock": {
+      "verts": 1706,
+      "faces": 1704,
+      "tris": 3408,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Side_L": {
+      "verts": 1514,
+      "faces": 1512,
+      "tris": 3024,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Side_R": {
+      "verts": 1514,
+      "faces": 1512,
+      "tris": 3024,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Tail_00": {
+      "verts": 1514,
+      "faces": 1512,
+      "tris": 3024,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Tail_01": {
+      "verts": 1514,
+      "faces": 1512,
+      "tris": 3024,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Tail_02": {
+      "verts": 1514,
+      "faces": 1512,
+      "tris": 3024,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Tie_0": {
+      "verts": 384,
+      "faces": 384,
+      "tris": 768,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Hair_Tie_1": {
+      "verts": 384,
+      "faces": 384,
+      "tris": 768,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    },
+    "Garment_HideShoulders": {
+      "verts": 9648,
+      "faces": 9632,
+      "tris": 19264,
+      "islands": 1,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "degenerate_faces": 0,
+      "inconsistent_normals_edges": 0
+    }
+  },
+  "profile": "render source study",
+  "eps_m": 5e-05,
+  "not_game_qa": true
+}

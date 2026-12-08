@@ -1,0 +1,15 @@
+{
+  "mode": "image-to-image",
+  "body": {
+    "prompt": "Create a clean professional 3D game CHARACTER MODEL SHEET using the attached approved concept image as the exact identity, costume, color and surface-style reference. Only depict the selected character described below. Landscape layout with FOUR FULL BODY VIEWS of THE SAME CHARACTER, left to right: front, exact left side profile, back, and front three-quarter view. Align the ground line and head height perfectly. All four views show the entire figure from hair to boot soles, with wide margins between figures. The first three views use orthographic projection with NO perspective. Neutral relaxed A-pose, both arms angled about 35 degrees from the torso, hands open and visible, feet shoulder-width apart. No handheld objects obscuring the body, accessories attached at waist/back only. Preserve the approved face personality, hair design, costume layering and refined painterly 3D material quality. Adapt proportions to an appealing 4.5-head-tall GAME character so hands, head and shoes read in an overhead simulation game, while retaining a youthful ADULT face and tasteful stylization. Not a baby or crude toy. Unified beautifully sculpted forms, hand-painted textures, soft neutral studio lighting, muted cream flat background, minimal contact shadow, no ground scenery. Show matching front-side-back details, physically consistent garment construction, functional leather straps, clearly separated arms and legs. Production quality, no text, no insets, no panels, no captions, no logo, no watermark. Do not combine different characters. Do not return a photographic human, capsule model, blank-dot eyes, childish bulbous body or character painting with missing feet.  SELECTED CHARACTER: C, the RIGHT female woodland artisan in the reference. Clearly pointed delicate ears, copper bob with ONE leaf pin on the left, amber almond eyes, pale turquoise open short coat with leaf embroidery over cream tunic, charcoal shorts, plum sash and hip pouch, purple-brown ankle boots. A small carved wooden craft tool holstered on belt. Matching elf ear length, hair silhouette, coat tails and pouch placement in all views.",
+    "imageUrls": [
+      "https://rh-hk-images-1252422369.cos.ap-hongkong.myqcloud.com/3282ef1c77cb4c69dbb6c5df501b3d47/output/de73a0f0-0691-4c7a-b03d-c451458dcf60.png"
+    ],
+    "width": 2560,
+    "height": 1440,
+    "outputFormat": "png",
+    "watermark": "false",
+    "background": "opaque",
+    "optimizePromptMode": "standard"
+  }
+}

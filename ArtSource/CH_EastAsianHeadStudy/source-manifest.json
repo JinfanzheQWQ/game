@@ -1,0 +1,101 @@
+{
+  "reference": "ArtSource/Concepts/early-settler-east-asian-002.png",
+  "sha256": "69be80e3c4f51c929c8b0e1886cc8f37057d796641ec31f6075e72dcad2af1c3",
+  "reference_resolution": [
+    1024,
+    1024
+  ],
+  "face_effective_resolution_approx": [
+    110,
+    130
+  ],
+  "observed": [
+    "warm tan skin",
+    "black swept tied hair",
+    "straight thick eyebrows",
+    "adult jaw",
+    "closed mild smile",
+    "ochre hide garment"
+  ],
+  "inferred": [
+    "exact body scale",
+    "profile and rear",
+    "hair depth and nape attachment"
+  ],
+  "base_mesh": "../ThirdParty/MakeHuman/base.obj",
+  "base_license": "CC0; see preserved LICENSE.ASSETS.md and provenance.json",
+  "reference_landmarks_px_approx": {
+    "hair_crown": [
+      351,
+      60
+    ],
+    "visible_ear": [
+      306,
+      137
+    ],
+    "near_eye": [
+      342,
+      128
+    ],
+    "far_eye": [
+      382,
+      129
+    ],
+    "nose_tip": [
+      365,
+      151
+    ],
+    "lip_center": [
+      363,
+      165
+    ],
+    "chin": [
+      358,
+      198
+    ],
+    "neckline_center": [
+      358,
+      245
+    ]
+  },
+  "reference_camera": {
+    "azimuth_degrees": -22,
+    "elevation_degrees": 3,
+    "status": "approximate; single concept, no true orthographic calibration"
+  },
+  "fixed_diagnostic_views": "r04 onwards; front/profile/back/threequarter/clay",
+  "likeness_quantitatively_verified": false,
+  "no_new_paid_images": false,
+  "latest_source": "HeadStudy_r25.blend",
+  "latest_source_sha256": "6c0fe974f8527726cb6dad09a8ee876508f27f407f55a7f9cea9664752222c12",
+  "material_sources": {
+    "skin_repaint_001": {
+      "job": "head-skin-repaint-001",
+      "task": "2129973570045140993",
+      "usage": "forehead-only microdetail, whole face rejected due beard"
+    },
+    "skin_repaint_002": {
+      "job": "head-skin-repaint-002",
+      "task": "2129982518664286210",
+      "usage": "inspected clean-shaven front pigment with measured alignment and approximate illumination suppression",
+      "review": "facepaint/repaint-002-review.json"
+    },
+    "procedural": "hair groom, skin microrelief, leather grain and roughness authored in build/"
+  },
+  "texture_sha256": {
+    "T_Brow_Fibers.png": "18ba4272129bb14de1a6cd59abc8b16ac470b090bd80b35757c55f6a564d614f",
+    "T_Face_MicroRelief.png": "f5b64af92493eae66a8f81a3c94776322710c78254961d7e4f606141e239da47",
+    "T_Face_Pigment.png": "1b68d1cfdff5bf77718c7baafb5f725d6ba78799fa0c90dc3f8364ed2af25910",
+    "T_Skin_MicroColor.png": "13260b0713379deca901e43123f4863bc61eeb62c047c37165c588481ba5c672",
+    "T_Skin_MicroRelief.png": "6e711ae158bf0b95d78e720c9859a96c687aa18824f743f30183007947283168",
+    "T_Face_Pigment_Bound.png": "66b32a9398789a36d509ed42d19615bd38b69d388c70049bc925fc9eff3ba0c9"
+  },
+  "texture_preservation": "Revision blend files pack their texture bytes; old source snapshots are accompanied by these frozen blends.",
+  "latest_rejected_candidate": {
+    "source": "HeadStudy_r29.blend",
+    "sha256": "c867a1387139035d0249306ff6e3b2c76a342c5857cd435c3ce77b93cdf5d71d",
+    "aesthetic_accepted": false,
+    "generator_snapshots": "build/r29-*.py",
+    "retained_baseline": "HeadStudy_r25.blend"
+  }
+}

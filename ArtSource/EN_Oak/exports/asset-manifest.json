@@ -1,0 +1,50 @@
+{
+  "status": "development-preview candidate; final reference fidelity not approved",
+  "units": "metres",
+  "sourceUp": "Z",
+  "engineUp": "Y",
+  "engine": "Unity 2022.3 URP",
+  "texture": "T_OakAtlas.png",
+  "textureSize": [
+    512,
+    512
+  ],
+  "material": "URP Lit / AlphaClip 0.45 / Cull Off / sRGB / instancing",
+  "inferred": [
+    "depth and rear branching",
+    "4.5m size",
+    "orthographic approximation of the concept camera"
+  ],
+  "lods": {
+    "Oak": {
+      "triangles": 2700,
+      "size": [
+        4.379450798034668,
+        2.7073426246643066,
+        4.55282735824585
+      ],
+      "vertices": 2948,
+      "file": "Oak.fbx"
+    },
+    "OakMiddle": {
+      "triangles": 592,
+      "size": [
+        4.379450798034668,
+        2.7073426246643066,
+        4.600473403930664
+      ],
+      "vertices": 632,
+      "file": "OakMiddle.fbx"
+    },
+    "OakFar": {
+      "triangles": 154,
+      "size": [
+        4.228090286254883,
+        2.6147897243499756,
+        4.730489730834961
+      ],
+      "vertices": 95,
+      "file": "OakFar.fbx"
+    }
+  }
+}

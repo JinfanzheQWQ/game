@@ -1,0 +1,9 @@
+{
+  "layout": "layout.png",
+  "board": "repaint-board.png",
+  "board_sha256": "bc89334e2e2cd06a25fe072a6c0398c11025e4d7413d547e3aa9c46499d1a3e3",
+  "reference": "../Concepts/early-settler-east-asian-002.png",
+  "mode": "one input board, one output at 1K",
+  "purpose": "skin albedo only; inspect registration before applying",
+  "source_revision": "r12"
+}
